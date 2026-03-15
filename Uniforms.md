@@ -173,6 +173,39 @@ uniform bool IEXT_offhand_enchanted;
 
 ***
 
+# World
+
+> [!IMPORTANT]
+> The world uniforms require the mod to be installed on the server!
+
+### IEXT_first_dragon_killed
+```glsl 
+uniform bool IEXT_first_dragon_killed;
+```
+
+### IEXT_ender_dragon_fight
+```glsl 
+uniform bool IEXT_ender_dragon_fight;
+```
+
+### IEXT_ender_dragon_crystals
+```glsl 
+uniform int IEXT_ender_dragon_crystals;
+```
+
+### IEXT_ender_dragon_players
+```glsl 
+uniform int IEXT_ender_dragon_players;
+```
+
+### IEXT_ender_dragon_progress
+```glsl 
+uniform float IEXT_ender_dragon_progress;
+```
+
+***
+
+
 # Beltborne Lanterns
 
 ### IEXT_beltborne_lanterns_Id
