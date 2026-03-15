@@ -1,4 +1,4 @@
-Iris Extension allows the shader to disable geometry and tessellation shaders per program. All tessellation and geometry shaders follow the Iris behaviour which means they are enabled by default.
+Iris Extension allows the shader to disable geometry and tessellation shaders per program. Tessellation and geometry shaders follow the Iris behaviour which means they are all enabled by default.
 
 They can be disabled as follows:
 ```
