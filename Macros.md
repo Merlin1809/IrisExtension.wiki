@@ -1,5 +1,12 @@
-### `IEXT_ENABLED` is defined if the IrisExtension mod is installed.
+## `IEXT_ENABLED` 
+This macro is defined if the IrisExtension mod is installed.
 
-### `SERENE_SEASONS` is defined if the Serene Seasons mod is installed.
+***
 
-### `BELTBORNE_LANTERNS` is defined if the Beltborne Lanterns mod is installed.
+## `SERENE_SEASONS` 
+This macro is defined if the Serene Seasons mod is installed.
+
+***
+
+## `BELTBORNE_LANTERNS` 
+This macro is defined if the Beltborne Lanterns mod is installed.
