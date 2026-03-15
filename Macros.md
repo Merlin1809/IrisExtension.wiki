@@ -1,5 +1,5 @@
 ## `IEXT_ENABLED` 
-This macro is defined if the IrisExtension mod is installed.
+This macro is defined if the Iris Extension mod is installed.
 
 ***
 
