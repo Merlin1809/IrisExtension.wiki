@@ -4,7 +4,7 @@ IrisExtension allows up to 10 custom keybinds to be used by the shader. They are
 
 ```iext_key.<index> = <method>```
 
-Fill `<index>` with a number ranging from 0 to 9 and `<method>` with either `HOLD` or `TOGGLE` to setup the key.
+Fill `<index>` with a number ranging from 0 to 9 and `<method>` with either `HOLD` or `TOGGLE` to setup the key for usage in the shader.
 
 
 ***
