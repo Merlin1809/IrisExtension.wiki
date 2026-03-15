@@ -44,11 +44,6 @@ uniform bool IEXT_regeneration_effect;
 uniform bool IEXT_sleeping;
 ```
 
-### IEXT_underwater
-```glsl 
-uniform bool IEXT_underwater;
-```
-
 ### IEXT_crouching
 ```glsl 
 uniform bool IEXT_crouching;
@@ -62,6 +57,11 @@ uniform bool IEXT_crawling;
 ### IEXT_using_spyglass
 ```glsl 
 uniform bool IEXT_using_spyglass;
+```
+
+### IEXT_underwater
+```glsl 
+uniform bool IEXT_underwater;
 ```
 
 ### IEXT_vehicle_underwater
