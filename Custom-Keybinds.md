@@ -1,6 +1,6 @@
 ## Key Setup
 
-IrisExtension allows up to 10 custom keybinds to be used by the shader. They are set in the default Minecraft keybinds menu and are all unbound by default.
+Iris Extension allows up to 10 custom keybinds to be used by the shader. They are set in the default Minecraft keybinds menu and are all unbound by default.
 
 ```iext_key.<index> = <method>```
 
