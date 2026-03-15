@@ -163,12 +163,12 @@ uniform bool IEXT_offhand_enchanted;
 
 ### IEXT_vehicle_armor_enchanted
 ```glsl 
-uniform bool IEXT_offhand_enchanted;
+uniform bool IEXT_vehicle_armor_enchanted;
 ```
 
 ### IEXT_vehicle_saddle_enchanted
 ```glsl 
-uniform bool IEXT_offhand_enchanted;
+uniform bool IEXT_vehicle_saddle_enchanted;
 ```
 
 ***
