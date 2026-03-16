@@ -15,3 +15,8 @@ To use the key in the shader, each key is assigned to a uniform:
 ```glsl
 uniform bool IEXT_KEY_<index>;
 ```
+
+The translation is done in the shader language files like:
+```
+iris_extension.keybind.key<index>.name=<name>
+```
